@@ -1,5 +1,11 @@
 # @betteruseofai/dataset
 
+## 3.5.0
+
+Data only, refreshed by the weekly snapshot.
+
+- Great Britain as consumed (NESO) moved to 125.6 gCO2/kWh (months 94 to 172), twelve months to 2026-11.
+
 ## 3.4.0
 
 Data only, so a minor bump.
